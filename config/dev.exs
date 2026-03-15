@@ -3,13 +3,13 @@ import Config
 # Configure your database
 config :futbol_flow, FutbolFlow.Repo,
   username: "postgres",
-  password: "postgres",
+  password: "flow_password_2026",
   hostname: "localhost",
   database: "futbol_flow_dev",
   stacktrace: true,
+  port: 5433,
   show_sensitive_data_on_connection_error: true,
   pool_size: 10
-
 # For development, we disable any cache and enable
 # debugging and code reloading.
 #

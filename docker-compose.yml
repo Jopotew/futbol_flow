@@ -1,0 +1,16 @@
+services:
+  postgres_db: # Cambiamos el nombre del servicio
+    image: postgres:15-alpine
+    container_name: futbol_flow_db_v2
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: flow_password_2026
+      POSTGRES_DB: futbol_flow_dev
+    ports:
+      - "5433:5432" # <-- MAPEO: Windows 5433 -> Docker 5432
+    volumes:
+      - db_data_v2:/var/lib/postgresql/data
+
+volumes:
+  db_data_v2:

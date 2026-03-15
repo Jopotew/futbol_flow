@@ -6,7 +6,7 @@ defmodule FutbolFlowWeb do
   This can be used in your application as:
 
       use FutbolFlowWeb, :controller
-      use FutbolFlowWeb, :html
+      use FutbolFlowWeb, :html short
 
   The definitions below will be executed for every controller,
   component, etc, so keep them short and clean, focused
